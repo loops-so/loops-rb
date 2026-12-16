@@ -987,7 +987,7 @@ response = LoopsSdk::Transactional.update(
 
 Ensure a transactional email has a draft email message. If a draft already exists it is returned unchanged; otherwise a new empty draft is created.
 
-[API Reference](https://loops.so/docs/api-reference/ensure-transactional-email-draft)
+[API Reference](https://loops.so/docs/api-reference/ensure-transactional-draft)
 
 #### Parameters
 
@@ -1183,7 +1183,7 @@ If there is a problem with the request, a descriptive error message will be retu
 
 Get Loops' dedicated sending IP addresses.
 
-[API Reference](https://loops.so/docs/api-reference/list-dedicated-sending-ips)
+[API Reference](https://loops.so/docs/api-reference/dedicated-sending-ips)
 
 #### Parameters
 
